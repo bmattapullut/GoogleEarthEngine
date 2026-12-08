@@ -1,16 +1,23 @@
 ---
 
-### 4. Global Spatial Data (`README.md`)
-*Addresses Criterion 4: Dedicated README, Structural Clarity, Background & Aims, Dataset Origins*
+### 5. `GoogleEarthEngine` (`README.md`) — Global Spatial Data
 
 ```markdown
-# Global Spatial Data (Google Earth Engine)
+# Global Spatial Data: Google Earth Engine Workflows
 
 ## Scientific Background & Aims
-Understanding marine and coastal ecosystems across regional to global scales requires cloud-based processing of multi-sensor satellite imagery, digital elevation models, oceanographic layers, and benthic habitat maps. The aim of this repository is to store reproducible Google Earth Engine (GEE) JavaScript workflows for spatial filtering, terrain and climate reductions, coastal change analysis, and shallow coral reef habitat quantification around marine research stations.
+Cloud-based geospatial analysis enables marine and environmental scientists to process global elevation, climate, land/ocean boundary, human-footprint, and coral reef habitat layers without downloading massive raw rasters locally. The aim of this repository is to store reproducible Google Earth Engine JavaScript workflows (`workshop1.js`–`workshop4.js` and `intro_to_gee.js`) alongside spatial analysis notes and project files.
 
 ## Repository Structure
 ```text
-├── scripts/            # Clean, commented Google Earth Engine JavaScript files (.js)
-├── exports/            # Exported CSV summary tables (e.g., station coral area rankings)
-└── figures/            # Map visualisations, custom legends, and workflow screenshots
+GoogleEarthEngine/
+├── MB5370SpatialDataAnalysis/  # Spatial data analysis directory
+├── intro_to_gee.js             # Introductory JavaScript and Google Earth Engine script
+├── workshop1.js                # Map visualisation using SRTM elevation data
+├── workshop2_part1.js          # Protected areas analysis in New Zealand
+├── workshop2_part2.js          # Elevation and climate analysis in Earth Engine
+├── workshop3.js                # Coastal population and nighttime lights change analysis
+├── workshop4.js                # Station buffering and coral area analysis
+├── GoogleEarthEngine.Rproj     # RStudio project file
+├── .gitignore                  # Git ignore rules
+└── README.md                   # Module overview, script index, dataset provenance, and run guide
